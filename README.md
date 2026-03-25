@@ -52,4 +52,4 @@ Titanic dataset from Data Science Dojo
 
 ## Author
 
-Your Name
+Aaron Figueroa
